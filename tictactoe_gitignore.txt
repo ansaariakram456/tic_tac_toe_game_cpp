@@ -1,0 +1,18 @@
+# Compiled binaries
+tictactoe
+tictactoe.exe
+tictactoe_vs_computer
+tictactoe_vs_computer.exe
+*.o
+*.out
+
+# Build directories
+build/
+bin/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
